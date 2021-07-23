@@ -1,0 +1,3 @@
+- Edit the [plugin version](https://github.com/Legacy-Fabric/fabric-example-mod/blob/1.8.9/build.gradle#L2) to a commit hash in `build.gradle`. These can be found on [Chocohead/Fabric-Loom](https://github.com/Chocohead/Fabric-Loom) 
+- Comment out / Remove [this](https://github.com/Legacy-Fabric/fabric-example-mod/blob/1.8.9/build.gradle#L22-L24) block line in `build.gradle`
+- Comment out / Remove [this](https://github.com/Legacy-Fabric/fabric-example-mod/blob/1.8.9/settings.gradle#L16) line in `settings.gradle`
