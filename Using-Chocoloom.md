@@ -1,4 +1,4 @@
-Chocoloom is not supported by us and things might break!
+⚠️ Chocoloom is not supported by us and things might break! ⚠️
 
 ### 1. Add Plugin repo
 
