@@ -1,0 +1,20 @@
+By default the `genSources` task uses the fabric [cfr](https://github.com/FabricMC/cfr) decompiler to generate Minecraft sources.
+Vineflower is a decompiler which contains many enhancements and generally produces much better source code. \
+With the [loom-vineflower](https://github.com/Juuxel/loom-vineflower) plugin it is possible to integrate it directly into your project.
+
+For more info see https://github.com/Juuxel/loom-vineflower#readme
+
+### Usage example
+
+```groovy
+// build.gradle
+
+plugins {
+    id 'io.github.juuxel.loom-vineflower' version "1.11.0"
+}
+```
+
+Instead of `genSources`, you can now run:
+```sh
+./gradlew genSourcesWithVineflower
+```
