@@ -22,7 +22,7 @@ modrinth {
 
     uploadFile = remapJar
     gameVersions = ["1.8.9"]
-    loaders = ["fabric"]
+    loaders = ["legacy-fabric"]
     dependencies {
         required.project "legacy-fabric-api"
     }
