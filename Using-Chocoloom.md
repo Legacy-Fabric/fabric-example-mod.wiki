@@ -1,6 +1,11 @@
 ⚠️ Chocoloom is not supported by us and things might break! ⚠️
 
-### 1. Add Plugin repo
+Update 2025: Chocoloom hasn't been updated in years and shouldn't be used anymore. \
+If you need some of the advanced features Chocoloom provided take a look at [Unimined](https://github.com/unimined/Unimined).
+
+----
+
+### 1. Add plugin repo
 
 In `settings.gradle` you need to add Jitpack as a maven.
 
